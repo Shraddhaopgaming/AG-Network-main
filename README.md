@@ -1,5 +1,5 @@
 
-# 🚀 Zensei Network
+# 🚀 AG Network
 
 **All-in-One Installer Script**
 
@@ -8,9 +8,9 @@
 
 ---
 
-## 🔧 What is The Zensei Network?
+## 🔧 What is The Ag Network?
 
-**The Zensei Network** is an **all-in-one installation script** designed to simplify server setup.
+**The AG Network** is an **all-in-one installation script** designed to simplify server setup.
 Panels, services, configs — sab kuch ek hi command me.
 Perfect for devs, hosters, and late-night sysadmins running on coffee ☕.
 
@@ -21,7 +21,7 @@ Perfect for devs, hosters, and late-night sysadmins running on coffee ☕.
 Run this command as **root** or with **sudo**:
 
 ```bash
-bash <(curl -s https://alphax.znx.qzz.io)
+bash <(curl -s https://github.com/Shraddhaopgaming/AG-Network-main)
 ```
 
 That’s it.
